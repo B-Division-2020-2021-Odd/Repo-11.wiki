@@ -7,6 +7,17 @@ Counting of coins is a tedious task when coins collection are large. Say for exa
 
 ![Coin Sorter And Counter](https://www.cumminsallison.com/static/loaded_images/jetsort-1000-coin-sorter--coin-counter-CumminsAllison-55665787.jpeg)
 
+### Coin Counter
+Boland in his article (July 8, 1986) explains a method in coin counting. Coins are counted rotating table that is designed to catch and hold coins of different denominations at
+different positions. The method of counting uses a sensor which stores code in a disc to
+determine the denomination of a coin. This is an efficient way of counting coins since it
+is also very unlikely to fail because it uses codes for each kind of coin. The only downside
+of this method is the cost of materials that are going to be used. Code sensors are very
+expensive and are available in specialty shops only. The method is somewhat similar to
+bar coding which also uses a sensor in detecting the bars in every code.an be either too thin or too thick
+
+![Jetsort 6000](https://www.cumminsallison.com.au/static/loaded_images/jetsort-6000-coin-sorter-and-counter-CumminsAllison-82854211.jpeg)
+
 # Existing Solutions
 Some of the products available in the market taht are similar to the one required for project are listed as follows
  1.  Jetsort 1000:  The fastest and the most accurate coin sorter and coin counter industries. 
@@ -39,8 +50,12 @@ Some of the components used by the products available in the market are as follo
 Ideally the product must be priced within ₹4000.The aim is to get the project done with minimal budget and maximum efficiency as well as safety.
 ## BIBLIOGRAPHY:
 [1] "Counts and Wraps Coins Quickly and Easily", Popular Science, February 1919, page 68 (via Google Books)
+
 [2] Coin Counter Database wiki — United States Patents	
 US 7672499 Method and Apparatus for Currency Discrimination and Counting by Raterman, Cummins-Allison Corp. (March 2, 2010)
+
+[3]https://www.cumminsallison.com.au/static/loaded_images/jetsort-6000-coin-sorter-and-counter-CumminsAllison-82854211.jpeg
+
 
 
 
