@@ -57,6 +57,20 @@ existing products?
 * Different sized coin holding crate
 * Sensor to count coins
 * Aurdino to control rotating of disk
-
-
+## 1.3. Questions asked to client / users for arriving at
+Objectives, Functions and Constraints
+|sl No.|Quetions|
+|---|---------------------------------------------------------------------------------------------------------------------------------------------------|
+|1|Should the machine be able to count and sort the coins automatically?|
+|2|Is the machine portable?|
+|3|How many types of coins the machine should differentiate, sort and count?|
+|4|What should be the size of the machine?|
+|5|How many coins should the machine sort/count per minute?|
+|6|What should be the cost of the machine?|
+|7|What should be the efficiency of the machine?|
+|8|Does the machine should display the amount after counting?|
+|9|Does the machine should be able to store coins safely after counting?|
+|10|Should the machine alert the user about the completion of process?|
+|11|What about the safety and materials used to build the machine?|
+|12|Does the machine require any other features?|
     
