@@ -73,4 +73,19 @@ Objectives, Functions and Constraints
 |10|Should the machine alert the user about the completion of process?|
 |11|What about the safety and materials used to build the machine?|
 |12|Does the machine require any other features?|
-    
+
+### 1.4 Requirement Analysis
+|A.No.|Answer|O|C|F|
+|--|----------------------------------------------------------------------------------------|--|--|--|
+|1|The machine should count and sort coins by itself.|✓| | |
+|2|The mschine should be portable.|✓| | |
+|3|The machine should be able to sort at least three types of coins.|✓| | |
+|4|The size of the machine should be approximately 360*317*220 mm.| |✓| |
+|5|The machine should sort at least 50 coins per minute.| |✓| |
+|6|The machine cost should not exceed Rs2500/-| |✓| |
+|7|The machine should be more efficient.|✓| | |
+|8|The machine should display the amount collected after counting.| | |✓|
+|9|The machine should be able to store coins safely after counting.| | |✓|
+|10|The machine should alert the user about the completion of process.| | |✓|
+|11|The operation of the machine should be safe.|✓| | |
+|12|The machine should be built within specified materials.| |✓| |    
