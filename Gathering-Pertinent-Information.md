@@ -89,3 +89,13 @@ Objectives, Functions and Constraints
 |10|The machine should alert the user about the completion of process.| | |✓|
 |11|The operation of the machine should be safe.|✓| | |
 |12|The machine should be built within specified materials.| |✓| |    
+
+## 1.5 List Of Objectives
+|Sl.No|Objectives|
+|--|------------------------------------------------------------------------------------------|
+|1|The machine should sort and count coins by itself.|
+|2|The machine should be able to sort and count at least three types of coins.|
+|3|The machine should be portable.|
+|4|The machine should safe and easy to use.|
+|5|The machine should be efficient.|
+|6|The machine should be automatic|
