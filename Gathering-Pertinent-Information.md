@@ -33,7 +33,6 @@ the products are mentioned below;
  #### 3. Generic Automatic Digital Electronic US Coins Counter Money
 Sorter 
 ![](https://images-na.ssl-images-amazon.com/images/I/91MP1T0l67L._SY550_.jpg) ![](https://images-na.ssl-images-amazon.com/images/I/91FkF%2BJoZZL._SY355_.jpg) ![](https://images-na.ssl-images-amazon.com/images/I/61SWciKDP-L._SY355_.jpg)
-
 ### What is working principle behind the existing products?
 Standard coin sorting machines operate by feeding coins of different
 sizes into openings. In some cases, the top trays holes will be large
