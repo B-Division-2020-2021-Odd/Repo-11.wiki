@@ -1,11 +1,7 @@
 # 1.Problem Definition
 
 ## 1.1. Need statement
-A local temple is wishing to automate the
-process of coin segregation for the money
-collected in the donation box. They are in need
-of a machine which can segregate the coins and
-tell the amount of money collected.
+PK packaging industry, Hubballi is trying to package items with different shapes, sizes, and colors. The industry is looking for an automated solution for sorting the items before they are sent for the packaging unit.
 
 ## 1.2. Gathering Pertinent Information
 ### What historical benchmarks in technology are associated with your
