@@ -67,5 +67,5 @@ Design a automatic sorting machine which is able to sort and count coins by itse
 |2.|The machine should be able to store the coins safely after counting.|
 |3.|The machine should indicate the process completion by alarm signal.| 
 
-# problem definition 1.3
+# Problem definition 1.3
 design a automatic sorting machine which is able to sort and count by itself,it should atleast sort and count three types of coiins,should be portable it should be safe and easy to use and efficient.the cost of the machine should not exceed Rs.4000 it should count atleast 25 coins per minute the size of the machine should not exceed 2*2 feet the machine shoukd be made within the permitted time and should be built using the given materials.Machine should display the amount after counting,the machine should be able to store the coins safely after counting and should indicate the process after completion by alarm signal
