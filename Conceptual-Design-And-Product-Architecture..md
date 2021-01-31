@@ -5,12 +5,15 @@
 |Sl No.|Functions|
 |---|----------------------------------------------------------------------------|
 |1|Take the coins as input|
-|2|Move the coin to counting section|
-|3|Count the coins|
-|4|Sort the coin|
-|5|Display the amount|
-|6|Collect the sorted the coins|
-|7|Indicate the user once the process is done|
+|2 | accepting a coin|
+|3| holding a coin|
+|4| detecting a coin|
+|5|Move the coin to counting section|
+|6|Count the coins|
+|7|Sort the coin|
+|8|Display the amount|
+|9|Collect the sorted coins|
+|10|Indicate the user once the process is done|
 
  
 
