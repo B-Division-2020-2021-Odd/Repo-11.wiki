@@ -22,9 +22,9 @@
 ![Function Clustering](https://user-images.githubusercontent.com/77372227/106391006-2dc46780-6411-11eb-980b-265aeb98e9cc.png))
 
 ## 2.4 Subsystems Identified
-1.Sorting of coin unit
-2.Sensing the coin unit
-3.Displaying the total amount unit
+1. Sorting of coin unit
+1. Sensing the coin unit
+1. Displaying the total amount unit
 
 
  
