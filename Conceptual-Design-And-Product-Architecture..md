@@ -15,5 +15,9 @@
 |9|Display the amount|
 |10|Indicate the user once the process is done|
 
+## Function Tree 2.2
+![Function tree](https://user-images.githubusercontent.com/77372227/106390724-c0fc9d80-640f-11eb-9c2a-07e80da68f77.png))
+
+
  
 
