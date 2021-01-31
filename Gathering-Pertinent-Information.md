@@ -85,3 +85,11 @@ existing products?
 * Sensor to count coins
 * Aurdino to control rotating of disk
 
+### WORKING PRINCIPLE OF THE SOLUTIONS:
+In any given currency, each coin type has its own unique diameter and thickness
+Accurately separate coins based on these parameters and funnel them into different
+receiving cups.
+Mixed-coin counters use automated sensors and rotating discs.
+Coin counters use physical or optical sensors to tally each coin as it passes by.
+Some use photocopy sensor rotating wheels and cardboard to design their product.
+
