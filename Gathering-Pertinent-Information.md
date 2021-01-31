@@ -4,6 +4,7 @@
 PK packaging industry, Hubballi is trying to package items with different shapes, sizes, and colors. The industry is looking for an automated solution for sorting the items before they are sent for the packaging unit.
 
 ## 1.2. Gathering Pertinent Information
+
 ### What historical benchmarks in technology are associated with your
 project?
 There were lot of problems in counting and separating the coin in
@@ -24,11 +25,41 @@ There is a new technology being used to separate coins and count
 them simultaneously. The name of the product is “Coin sorter”.
 These are used mainly in banks, temples, theme parks etc. Some of
 the products are mentioned below;
+
 #### 1. Royal Sovereign FS-2 Fast Electronic Coin Sorter
 #### 2. Pennies through Quarters Cassida C100 Electronic Coin Sorter
  #### 3. Generic Automatic Digital Electronic US Coins Counter Money
 Sorter 
+
 ![](https://images-na.ssl-images-amazon.com/images/I/91MP1T0l67L._SY550_.jpg) ![](https://images-na.ssl-images-amazon.com/images/I/91FkF%2BJoZZL._SY355_.jpg) ![](https://images-na.ssl-images-amazon.com/images/I/61SWciKDP-L._SY355_.jpg)
+
+### JetSort 3000 Coin Sorter and Counter
+High-volume, compact coin sorter and counter
+
+The JetSort 3000 coin sorter and coin counter can process up to 4,500 coins per minute. Its advanced coin counting features, plus an easy-to-use illuminated, touch-screen display puts key sorting operations at your fingertips.
+
+Small enough for countertops yet large enough for high coin volumes, the JetSort 3000 commercial coin sorter and coin counter handles high coin volumes with increased speed and accuracy and can handle up to seven coin types, including custom coins and tokens.
+
+* Gain efficiency with processing speeds up to 4,500 coins per minute.
+* Ensure balanced deposits with 99.995% accuracy.
+* Gain convenience and space savings with front access to containers.
+* Improve flexibility with rich features and options designed for your changing business needs.
+
+![jet coin sorter 3000](https://www.cumminsallison.com/static/loaded_images/jetsort-1000-coin-sorter--coin-counter-CumminsAllison-55665787.jpeg)
+### JetSort 6000 Coin Sorter and Counter
+Count and sort up to 10,000 coins per minute
+
+Especially designed for coin-intensive businesses, the JetSort 6000 high-volume commercial coin sorter and counter is fast, reliable and durable.
+
+Designed to process 10,000 dimes a minute with 99.995% sorting accuracy, this fast and efficient commercial coin sorting machine is warranted to 50 million coins.
+
+* Maximize efficiency with processing speeds up to 10,000 coins per minute.
+* Ensure balanced deposits with 99.995% accuracy and exact bag stops.
+* Expand processing volume with dual bags for high-volume denominations.
+* Improve flexibility with rich features and options designed for your changing business needs.
+
+![jet sort 6000](https://www.cumminsallison.com/static/loaded_images/jetsort-6000-coin-sorter--coin-counter-CumminsAllison-40212972.jpeg)
+
 ### What is working principle behind the existing products?
 Standard coin sorting machines operate by feeding coins of different
 sizes into openings. In some cases, the top trays holes will be large
