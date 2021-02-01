@@ -25,7 +25,7 @@ Objectives, Functions and Constraints
 |1|The machine should count and sort coins by itself.|✓| | |
 |2|The mschine should be portable.|✓| | |
 |3|The machine should be able to sort at least three types of coins.|✓| | |
-|4|The size of the machine should be approximately 1.5feetx1.5 feet.| |✓| |
+|4|The size of the machine should be approximately 2*2 feet.| |✓| |
 |5|The machine should sort at least 25 coins per minute.| |✓| |
 |6|The machine cost should not exceed Rs4000/-| |✓| |
 |7|The machine should be more efficient.|✓| | |
@@ -53,7 +53,7 @@ Design a automatic sorting machine which is able to sort and count coins by itse
 |--|-----------------------------------------------------------------------------------------------|
 |1.|The cost of the machine should not exceed 4000Rs|
 |2.|The machine should count at least 25 coins per minute.|
-|3.|The size of the machine should be|
+|3.|The size of the machine should be below 2*2 feet|
 |4.|The machine should be made within the restricted time period.|
 |5.|The machine should be built using given materials.|
 
