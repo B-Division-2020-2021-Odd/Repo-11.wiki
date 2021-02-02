@@ -37,7 +37,7 @@
 
 ## 2.6 Concept Generation
 ### Concept 1
-![Function tree](https://user-images.githubusercontent.com/77372227/106561812-636f6a80-654f-11eb-96ff-b06f28269dc1.png))
+
 ### Concept 2
 
 
