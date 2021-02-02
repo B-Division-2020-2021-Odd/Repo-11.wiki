@@ -15,27 +15,31 @@
 |9|Display the amount|
 |10|Indicate the user once the process is done|
 
-## 2.2 Function Tree 
-![Function Clustering](https://user-images.githubusercontent.com/77372227/106561545-e3e19b80-654e-11eb-8417-1efcb0e04830.png))
+## 2.2 Function Tree
+![Function tree](https://user-images.githubusercontent.com/77372227/106561812-636f6a80-654f-11eb-96ff-b06f28269dc1.png))
 
 ## 2.3 Function Clustering
-![Function Clustering](https://user-images.githubusercontent.com/77372227/106391006-2dc46780-6411-11eb-980b-265aeb98e9cc.png))
+![Function Clustering](https://user-images.githubusercontent.com/77372227/106561545-e3e19b80-654e-11eb-8417-1efcb0e04830.png))
 
 ## 2.4 Subsystems Identified
 1. Sorting of coin unit
 1. Sensing the coin unit
 1. Displaying the total amount unit
 
-# morphological chart
+# 2.5 morphological chart
 |function|means 1|means 2|means 3|means 4| means 5|
 |-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
 |sense the coins|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpdrdRimNej394nQIOMQK8_bQN3UrhHua8qLlRux93VSXKCxQkah-SpdVana9PB42UoAE9W8jJTgQ&usqp=CAc)  Ir sensor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJ8miRfPHj7oPEKEK5juB50DTgPYVR074nAw&usqp=CAU) Ultra sonic sensor|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsGAldO6ZDmSeD7snYrjaOgRtaUW9_tajCAQ&usqp=CAU) Proximity sensor|
 |Mechanism of sorting|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQq_H7p23RiK360DRRnedJZ0zKYCqOjRdwPbw&usqp=CAU) Sorting by gravity mechanism(horizontal insertion of coins)|![](https://i.pinimg.com/originals/39/4f/33/394f3310c867406dc459b661b0069bc6.jpg)|
 |Processing(Detecting the coin and calculating  the amount)|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ87eKqdX5motpg00JaFuZt1Vg-4Hs8amFWA&usqp=CAU) Arduino programming|
 |Display the amount|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlDuRDu7Zn7V0-4mW4UzSOIypdtaCQLlwo9g&usqp=CAU) Lcd display|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSRH-8JsOX_6d73F9R3MHfNZe6TvfIh5S_FiA&usqp=CAU) Led display|
-|Store the coins|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuNuigUaE4y8_jg2GuRFtnpterLmtJVNbvzg&usqp=CAU) Sectional storage of coins|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS40q7tsoKIfX6jVDG4NuaABmlh6n55yXx5VA&usqp=CAU)   Bag based storage|
+|Store the coins|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuNuigUaE4y8_jg2GuRFtnpterLmtJVNbvzg&usqp=CAU) Sectional storage of coins|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS40q7tsoKIfX6jVDG4NuaABmlh6n55yXx5VA&usqp=CAU)   Bag based storage| 
+
+## 2.6 Concept Generation
+## 2.6.1
 
 
- 
+
+
 
 -------------
