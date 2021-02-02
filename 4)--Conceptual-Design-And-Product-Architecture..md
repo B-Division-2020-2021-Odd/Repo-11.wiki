@@ -36,7 +36,10 @@
 |Store the coins|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTuNuigUaE4y8_jg2GuRFtnpterLmtJVNbvzg&usqp=CAU) Sectional storage of coins|![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS40q7tsoKIfX6jVDG4NuaABmlh6n55yXx5VA&usqp=CAU)   Bag based storage| 
 
 ## 2.6 Concept Generation
-## 2.6.1
+### Concept 1
+![Function tree](https://user-images.githubusercontent.com/77372227/106561812-636f6a80-654f-11eb-96ff-b06f28269dc1.png))
+### Concept 2
+
 
 
 
