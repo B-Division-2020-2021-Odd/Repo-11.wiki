@@ -37,6 +37,7 @@
 
 ## 2.6 Concept Generation
 ### Concept 1
+![unnamed](https://user-images.githubusercontent.com/77372227/106564389-27d69f80-6553-11eb-9f16-16029e4fab09.jpg))
 
 ### Concept 2
 
