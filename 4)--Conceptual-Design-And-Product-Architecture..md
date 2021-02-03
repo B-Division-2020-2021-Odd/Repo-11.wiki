@@ -5,15 +5,14 @@
 |Sl No.|Functions|
 |---|----------------------------------------------------------------------------|
 |1|Holding coins|
-|2| Accepting a coin|
-|3| Move the coin to sorting section|
-|4|sort the coins in thier particular section|
-|5|Detecting a coin|
-|6|store the coins in thier particular section|
-|7|Collect the sorted coins|
-|8|Count the coins|
-|9|Display the amount|
-|10|Indicate the user once the process is done|
+|2| Move the coin to sorting section|
+|3|sort the coins in thier particular section|
+|4|sensing a coin|
+|5|store the coins in thier particular section|
+|6|Collect the sorted coins|
+|7|Count the coins|
+|8|Display the amount|
+|9|Indicate the user once the process is done|
 
 ## 2.2 Function Tree
 ![Function tree](https://user-images.githubusercontent.com/77372227/106561812-636f6a80-654f-11eb-96ff-b06f28269dc1.png))
