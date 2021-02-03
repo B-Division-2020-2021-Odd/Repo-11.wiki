@@ -21,7 +21,7 @@ Objectives, Functions and Constraints
 |--|------------------------------------------------------------------------------------------|
 |1|The machine should sort and count coins by itself.|
 |2|The machine should be portable.|
-|3|The machine should safe and easy to use.|
+|3|The machine should be safe and easy to use.|
 |4|The machine should be semi automatic|
 
  # Problem Definition version 1.1
