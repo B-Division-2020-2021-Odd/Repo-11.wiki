@@ -27,4 +27,6 @@ pugh chart
 
 ## electronic circuit diagram
 
+![1614587400735](https://user-images.githubusercontent.com/77371423/109472036-9e55b700-7a97-11eb-887f-7cdc1d320869.jpg)
 
+## flowchart
