@@ -15,9 +15,9 @@ pugh chart
 |portability|    2   |   -  |   +  |datum  |  +  |
 |sort and count coins|   2   |   -  |   +   |  datum|    +   |
 |cost effective|    2   |   -  |  -  |  datum  |    -   |
-| + score|       |      |        |         |       |
-|- score |        |      |       |        |        |
-|total|       |      |        |        |          |
+| + score|     | 13     |   24     |         | 17      |
+|- score |        |  6    |   2    |        |      2  |
+|total|       |  7    |   22     |        |      15    |
 
 
 ## bill of materials
