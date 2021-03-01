@@ -39,10 +39,10 @@
 ![unnamed](https://user-images.githubusercontent.com/77372227/106564389-27d69f80-6553-11eb-9f16-16029e4fab09.jpg))
 
 ### Concept 2
-![unnamed](https://user-images.githubusercontent.com/77371423/106697393-a7707700-6604-11eb-9474-95131c585bd2.jpg)
+![IMG-1557](https://user-images.githubusercontent.com/77371423/106575925-9a9b4700-6562-11eb-9557-e29e7b52cf75.jpg))
 
 ### Concept3 
-![IMG-1557](https://user-images.githubusercontent.com/77371423/106575925-9a9b4700-6562-11eb-9557-e29e7b52cf75.jpg))
+ ![unnamed](https://user-images.githubusercontent.com/77371423/106697393-a7707700-6604-11eb-9474-95131c585bd2.jpg)
 
 ### Concept 4
 ![IMG-1558](https://user-images.githubusercontent.com/77371423/106576218-e9e17780-6562-11eb-97fd-078e392f1773.jpg))
