@@ -7,7 +7,7 @@
 |use of standard parts|    2            |
 |cost |               2            |
  
-pugh chart
+## Pugh chart
 |objectives |weightage |design 1|design 2|design 3|design 4|
 |-----------------------------------------------------------|-----------------------------------------------|--------------------------------------------------------------|----------------------------------------------------------------------------|------------------------------------------------------|-----------------------------------------------|
 |safety|   7  |  +   |   ++   |datum  |  +   |
@@ -20,15 +20,15 @@ pugh chart
 |total|       |  7    |   22     |        |      15    |
 
 
-## bill of materials
+## Bill of materials
 
 
 ![1614587543174](https://user-images.githubusercontent.com/77371423/109471748-343d1200-7a97-11eb-9cbc-afe034c00f34.jpg))
 
-## electronic circuit diagram
+## Electronic circuit diagram
 
 ![1614587400735](https://user-images.githubusercontent.com/77371423/109472036-9e55b700-7a97-11eb-887f-7cdc1d320869.jpg)
 
-## flowchart
+## Flowchart
 
 ![1614588107554 (2)](https://user-images.githubusercontent.com/77371423/109472934-c0036e00-7a98-11eb-8f9a-e29564cb5714.jpg))
