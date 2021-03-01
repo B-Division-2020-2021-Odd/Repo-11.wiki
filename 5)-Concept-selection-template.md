@@ -31,3 +31,4 @@ pugh chart
 
 ## flowchart
 
+![1614588107554 (2)](https://user-images.githubusercontent.com/77371423/109472934-c0036e00-7a98-11eb-8f9a-e29564cb5714.jpg))
