@@ -42,7 +42,7 @@
 ![IMG-1557](https://user-images.githubusercontent.com/77371423/106575925-9a9b4700-6562-11eb-9557-e29e7b52cf75.jpg))
 
 ### Concept3 
- ![unnamed](https://user-images.githubusercontent.com/77371423/106697393-a7707700-6604-11eb-9474-95131c585bd2.jpg)
+ 
 
 ### Concept 4
 ![IMG-1558](https://user-images.githubusercontent.com/77371423/106576218-e9e17780-6562-11eb-97fd-078e392f1773.jpg))
