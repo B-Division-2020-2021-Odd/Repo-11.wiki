@@ -19,3 +19,7 @@ pugh chart
 |- score |        |      |       |        |        |
 |total|       |      |        |        |          |
 
+
+## bill of materials 
+|
+
