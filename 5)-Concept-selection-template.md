@@ -20,6 +20,11 @@ pugh chart
 |total|       |      |        |        |          |
 
 
-## bill of materials 
-|
+## bill of materials
+
+
+![1614587543174](https://user-images.githubusercontent.com/77371423/109471748-343d1200-7a97-11eb-9cbc-afe034c00f34.jpg))
+
+## electronic circuit diagram
+
 
