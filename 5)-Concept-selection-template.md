@@ -31,8 +31,7 @@
 
 ## Flowchart
 
-![096018be-25a1-4f62-b2cb-7225687c4010](https://user-images.githubusercontent.com/77371423/110574005-4c411f80-8182-11eb-844c-a08bb8f61528.jpg)
-
+![096018be-25a1-4f62-b2cb-7225687c4010](https://user-images.githubusercontent.com/77371423/110574388-05075e80-8183-11eb-85e2-217c929abe6c.jpg))
 
 
 ## 3d modelling
