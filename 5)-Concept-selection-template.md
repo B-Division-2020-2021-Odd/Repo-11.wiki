@@ -34,4 +34,4 @@
 ![9c0b239c-f27f-4375-9903-d1c7227f05a6](https://user-images.githubusercontent.com/77371423/110574503-3c760b00-8183-11eb-80be-6b40d5fad24c.JPG))
 
 ## 3d modelling
-![be58ebb2-b815-4168-99d5-5e8cf78b4840](https://user-images.githubusercontent.com/77371423/110515203-238f3a80-812e-11eb-99ea-1905fae45710.JPG))
+![Screenshot (13)](https://user-images.githubusercontent.com/77371423/110893585-467f4180-831c-11eb-93a3-b1363342fdc0.png))
