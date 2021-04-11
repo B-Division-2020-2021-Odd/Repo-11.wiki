@@ -35,15 +35,19 @@
 
 ## 2.6 Concept Generation
 ### Concept 1
-![](![1614571953052](https://user-images.githubusercontent.com/77371423/109451611-d4813f80-7a73-11eb-813c-36dd8065af89.jpg)))
+
+![1614571953052](https://user-images.githubusercontent.com/77371423/109451611-d4813f80-7a73-11eb-813c-36dd8065af89.jpg)))
 
 ### Concept 2
+
 ![IMG-1557](https://user-images.githubusercontent.com/77371423/106575925-9a9b4700-6562-11eb-9557-e29e7b52cf75.jpg))
 
 ### Concept3 
 
+![03359540-c3b3-4b13-9eb1-773f9a3ed2e8](https://user-images.githubusercontent.com/77371423/114305827-6c545d80-9af7-11eb-9c37-9befb032c852.JPG))
 
 ### Concept 4
+
 ![IMG-1558](https://user-images.githubusercontent.com/77371423/106576218-e9e17780-6562-11eb-97fd-078e392f1773.jpg))
 
 
