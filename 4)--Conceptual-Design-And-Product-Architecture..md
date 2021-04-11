@@ -21,9 +21,9 @@
 ![Function Clustering](https://user-images.githubusercontent.com/77372227/106561545-e3e19b80-654e-11eb-8417-1efcb0e04830.png))
 
 ## 2.4 Subsystems Identified
-1. Sorting of coin unit
-1. Sensing the coin unit
-1. Displaying the total amount unit
+1. holding  unit
+1. coin sorting unit
+1. collecting  unit
 
 # 2.5 morphological chart
 |function|means 1|means 2|means 3|means 4| means 5|
