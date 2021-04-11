@@ -21,9 +21,18 @@
 
 
 ## Bill of materials
-
-
-![1614587543174](https://user-images.githubusercontent.com/77371423/109471748-343d1200-7a97-11eb-9cbc-afe034c00f34.jpg))
+|sl.no|Part name|Marerial with which part is made of|specifications of the part|quantity|fabrication process if needed|
+|-----|---------|-----------------------------------|--------------------------|--------|-----------------------------|
+|1|micro controller|arduino mega|AT2560|1|-|
+|2|dc motor|-|30 rpm|1|-|
+|3|Rotating unit|acrylic sheet|120*20|1|laser cutting|
+|4|l clamps|alluminium|1/2 inch|3|-|
+|5|nuts and bolts|-|1/2 inch|8|-|
+|6|holding unit|foam board|10*10cm,15*15cm|1|cutting|
+|7|base|foam sheet|40*40cm|1|cutting|
+|8|supporting|-|nails|15|-|
+|9|-|fewikwik|-|2|-|
+|10|rotating unit|nuts and bolts|6mm|4|-|
 
 ## Electronic circuit diagram
 
